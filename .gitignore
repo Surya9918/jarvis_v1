@@ -1,0 +1,26 @@
+# Environment variables & secrets
+.env
+vault.json
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database & local storage
+chroma_db/
+
+# Large model binaries
+models/*.gguf
+models/*.bin
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
